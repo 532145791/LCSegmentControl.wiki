@@ -1,0 +1,2 @@
+Welcome to the LCSegmentControl wiki!
+只需要简单的两行代码就可以实现添加多个分类的功能
